@@ -1,0 +1,46 @@
+modelo,variante,rango,n,recall_pct
+yolov5,few-shot 640,<8,413,14.8
+yolov5,few-shot 640,8–16,759,41.2
+yolov5,few-shot 640,16–32,337,54.3
+yolov5,few-shot 640,32–64,327,64.8
+yolov5,few-shot 640,>64,409,72.9
+yolov5,sin rama 640,<8,413,54.5
+yolov5,sin rama 640,8–16,759,58.1
+yolov5,sin rama 640,16–32,337,70.0
+yolov5,sin rama 640,32–64,327,74.9
+yolov5,sin rama 640,>64,409,79.5
+yolov5,few-shot 1280,<8,413,58.1
+yolov5,few-shot 1280,8–16,759,63.9
+yolov5,few-shot 1280,16–32,337,73.0
+yolov5,few-shot 1280,32–64,327,65.4
+yolov5,few-shot 1280,>64,409,58.9
+yolov8,few-shot 640,<8,413,17.4
+yolov8,few-shot 640,8–16,759,43.9
+yolov8,few-shot 640,16–32,337,56.4
+yolov8,few-shot 640,32–64,327,70.6
+yolov8,few-shot 640,>64,409,75.3
+yolov8,sin rama 640,<8,413,55.4
+yolov8,sin rama 640,8–16,759,62.1
+yolov8,sin rama 640,16–32,337,71.8
+yolov8,sin rama 640,32–64,327,73.4
+yolov8,sin rama 640,>64,409,86.1
+yolov8,few-shot 1280,<8,413,65.9
+yolov8,few-shot 1280,8–16,759,71.1
+yolov8,few-shot 1280,16–32,337,77.7
+yolov8,few-shot 1280,32–64,327,72.2
+yolov8,few-shot 1280,>64,409,70.4
+yolo11,few-shot 640,<8,413,18.2
+yolo11,few-shot 640,8–16,759,44.7
+yolo11,few-shot 640,16–32,337,59.6
+yolo11,few-shot 640,32–64,327,74.3
+yolo11,few-shot 640,>64,409,73.1
+yolo11,sin rama 640,<8,413,49.4
+yolo11,sin rama 640,8–16,759,53.8
+yolo11,sin rama 640,16–32,337,64.4
+yolo11,sin rama 640,32–64,327,71.9
+yolo11,sin rama 640,>64,409,81.7
+yolo11,few-shot 1280,<8,413,61.3
+yolo11,few-shot 1280,8–16,759,70.9
+yolo11,few-shot 1280,16–32,337,78.9
+yolo11,few-shot 1280,32–64,327,73.7
+yolo11,few-shot 1280,>64,409,74.8

@@ -1,0 +1,901 @@
+modelo,variante,recall,precision
+yolov5,few-shot 640,0.0,1.0
+yolov5,few-shot 640,0.01,1.0
+yolov5,few-shot 640,0.02,1.0
+yolov5,few-shot 640,0.03,1.0
+yolov5,few-shot 640,0.04,1.0
+yolov5,few-shot 640,0.0501,1.0
+yolov5,few-shot 640,0.0601,0.9957
+yolov5,few-shot 640,0.0701,0.9957
+yolov5,few-shot 640,0.0801,0.9957
+yolov5,few-shot 640,0.0901,0.9957
+yolov5,few-shot 640,0.1001,0.9957
+yolov5,few-shot 640,0.1101,0.9938
+yolov5,few-shot 640,0.1201,0.9938
+yolov5,few-shot 640,0.1301,0.9938
+yolov5,few-shot 640,0.1401,0.9938
+yolov5,few-shot 640,0.1502,0.9917
+yolov5,few-shot 640,0.1602,0.9893
+yolov5,few-shot 640,0.1702,0.9798
+yolov5,few-shot 640,0.1802,0.9759
+yolov5,few-shot 640,0.1902,0.9759
+yolov5,few-shot 640,0.2002,0.9749
+yolov5,few-shot 640,0.2102,0.9746
+yolov5,few-shot 640,0.2202,0.9746
+yolov5,few-shot 640,0.2302,0.9741
+yolov5,few-shot 640,0.2402,0.9712
+yolov5,few-shot 640,0.2503,0.9624
+yolov5,few-shot 640,0.2603,0.9567
+yolov5,few-shot 640,0.2703,0.9522
+yolov5,few-shot 640,0.2803,0.9461
+yolov5,few-shot 640,0.2903,0.9429
+yolov5,few-shot 640,0.3003,0.9401
+yolov5,few-shot 640,0.3103,0.9361
+yolov5,few-shot 640,0.3203,0.9314
+yolov5,few-shot 640,0.3303,0.9277
+yolov5,few-shot 640,0.3403,0.9225
+yolov5,few-shot 640,0.3504,0.9125
+yolov5,few-shot 640,0.3604,0.9091
+yolov5,few-shot 640,0.3704,0.9038
+yolov5,few-shot 640,0.3804,0.8896
+yolov5,few-shot 640,0.3904,0.8788
+yolov5,few-shot 640,0.4004,0.8546
+yolov5,few-shot 640,0.4104,0.8459
+yolov5,few-shot 640,0.4204,0.8252
+yolov5,few-shot 640,0.4304,0.8015
+yolov5,few-shot 640,0.4404,0.7838
+yolov5,few-shot 640,0.4505,0.7668
+yolov5,few-shot 640,0.4605,0.7323
+yolov5,few-shot 640,0.4705,0.7195
+yolov5,few-shot 640,0.4805,0.6807
+yolov5,few-shot 640,0.4905,0.6326
+yolov5,few-shot 640,0.5005,0.6001
+yolov5,few-shot 640,0.5105,0.5538
+yolov5,few-shot 640,0.5205,0.4801
+yolov5,few-shot 640,0.5305,0.4268
+yolov5,few-shot 640,0.5405,0.3667
+yolov5,few-shot 640,0.5506,0.324
+yolov5,few-shot 640,0.5606,0.2667
+yolov5,few-shot 640,0.5706,0.2165
+yolov5,few-shot 640,0.5806,0.1743
+yolov5,few-shot 640,0.5906,0.1137
+yolov5,few-shot 640,0.6006,0.0
+yolov5,few-shot 640,0.6106,0.0
+yolov5,few-shot 640,0.6206,0.0
+yolov5,few-shot 640,0.6306,0.0
+yolov5,few-shot 640,0.6406,0.0
+yolov5,few-shot 640,0.6507,0.0
+yolov5,few-shot 640,0.6607,0.0
+yolov5,few-shot 640,0.6707,0.0
+yolov5,few-shot 640,0.6807,0.0
+yolov5,few-shot 640,0.6907,0.0
+yolov5,few-shot 640,0.7007,0.0
+yolov5,few-shot 640,0.7107,0.0
+yolov5,few-shot 640,0.7207,0.0
+yolov5,few-shot 640,0.7307,0.0
+yolov5,few-shot 640,0.7407,0.0
+yolov5,few-shot 640,0.7508,0.0
+yolov5,few-shot 640,0.7608,0.0
+yolov5,few-shot 640,0.7708,0.0
+yolov5,few-shot 640,0.7808,0.0
+yolov5,few-shot 640,0.7908,0.0
+yolov5,few-shot 640,0.8008,0.0
+yolov5,few-shot 640,0.8108,0.0
+yolov5,few-shot 640,0.8208,0.0
+yolov5,few-shot 640,0.8308,0.0
+yolov5,few-shot 640,0.8408,0.0
+yolov5,few-shot 640,0.8509,0.0
+yolov5,few-shot 640,0.8609,0.0
+yolov5,few-shot 640,0.8709,0.0
+yolov5,few-shot 640,0.8809,0.0
+yolov5,few-shot 640,0.8909,0.0
+yolov5,few-shot 640,0.9009,0.0
+yolov5,few-shot 640,0.9109,0.0
+yolov5,few-shot 640,0.9209,0.0
+yolov5,few-shot 640,0.9309,0.0
+yolov5,few-shot 640,0.9409,0.0
+yolov5,few-shot 640,0.951,0.0
+yolov5,few-shot 640,0.961,0.0
+yolov5,few-shot 640,0.971,0.0
+yolov5,few-shot 640,0.981,0.0
+yolov5,few-shot 640,0.991,0.0
+yolov5,sin rama 640,0.0,1.0
+yolov5,sin rama 640,0.01,1.0
+yolov5,sin rama 640,0.02,1.0
+yolov5,sin rama 640,0.03,1.0
+yolov5,sin rama 640,0.04,1.0
+yolov5,sin rama 640,0.0501,1.0
+yolov5,sin rama 640,0.0601,1.0
+yolov5,sin rama 640,0.0701,1.0
+yolov5,sin rama 640,0.0801,1.0
+yolov5,sin rama 640,0.0901,1.0
+yolov5,sin rama 640,0.1001,0.9942
+yolov5,sin rama 640,0.1101,0.9942
+yolov5,sin rama 640,0.1201,0.9942
+yolov5,sin rama 640,0.1301,0.9942
+yolov5,sin rama 640,0.1401,0.9942
+yolov5,sin rama 640,0.1502,0.9942
+yolov5,sin rama 640,0.1602,0.9928
+yolov5,sin rama 640,0.1702,0.9928
+yolov5,sin rama 640,0.1802,0.9928
+yolov5,sin rama 640,0.1902,0.9921
+yolov5,sin rama 640,0.2002,0.9921
+yolov5,sin rama 640,0.2102,0.9921
+yolov5,sin rama 640,0.2202,0.9921
+yolov5,sin rama 640,0.2302,0.9891
+yolov5,sin rama 640,0.2402,0.9891
+yolov5,sin rama 640,0.2503,0.9863
+yolov5,sin rama 640,0.2603,0.9863
+yolov5,sin rama 640,0.2703,0.9863
+yolov5,sin rama 640,0.2803,0.9863
+yolov5,sin rama 640,0.2903,0.985
+yolov5,sin rama 640,0.3003,0.9826
+yolov5,sin rama 640,0.3103,0.9803
+yolov5,sin rama 640,0.3203,0.9775
+yolov5,sin rama 640,0.3303,0.9774
+yolov5,sin rama 640,0.3403,0.9774
+yolov5,sin rama 640,0.3504,0.9774
+yolov5,sin rama 640,0.3604,0.9774
+yolov5,sin rama 640,0.3704,0.9774
+yolov5,sin rama 640,0.3804,0.9774
+yolov5,sin rama 640,0.3904,0.9774
+yolov5,sin rama 640,0.4004,0.9774
+yolov5,sin rama 640,0.4104,0.9769
+yolov5,sin rama 640,0.4204,0.9766
+yolov5,sin rama 640,0.4304,0.9757
+yolov5,sin rama 640,0.4404,0.9757
+yolov5,sin rama 640,0.4505,0.9753
+yolov5,sin rama 640,0.4605,0.9728
+yolov5,sin rama 640,0.4705,0.9726
+yolov5,sin rama 640,0.4805,0.9704
+yolov5,sin rama 640,0.4905,0.9676
+yolov5,sin rama 640,0.5005,0.9632
+yolov5,sin rama 640,0.5105,0.9607
+yolov5,sin rama 640,0.5205,0.9591
+yolov5,sin rama 640,0.5305,0.9582
+yolov5,sin rama 640,0.5405,0.9572
+yolov5,sin rama 640,0.5506,0.9552
+yolov5,sin rama 640,0.5606,0.9502
+yolov5,sin rama 640,0.5706,0.9447
+yolov5,sin rama 640,0.5806,0.9356
+yolov5,sin rama 640,0.5906,0.9264
+yolov5,sin rama 640,0.6006,0.9152
+yolov5,sin rama 640,0.6106,0.9018
+yolov5,sin rama 640,0.6206,0.8919
+yolov5,sin rama 640,0.6306,0.8817
+yolov5,sin rama 640,0.6406,0.8669
+yolov5,sin rama 640,0.6507,0.8397
+yolov5,sin rama 640,0.6607,0.81
+yolov5,sin rama 640,0.6707,0.7898
+yolov5,sin rama 640,0.6807,0.7135
+yolov5,sin rama 640,0.6907,0.6848
+yolov5,sin rama 640,0.7007,0.6458
+yolov5,sin rama 640,0.7107,0.5891
+yolov5,sin rama 640,0.7207,0.5554
+yolov5,sin rama 640,0.7307,0.5259
+yolov5,sin rama 640,0.7407,0.4857
+yolov5,sin rama 640,0.7508,0.4115
+yolov5,sin rama 640,0.7608,0.3625
+yolov5,sin rama 640,0.7708,0.3099
+yolov5,sin rama 640,0.7808,0.2466
+yolov5,sin rama 640,0.7908,0.1995
+yolov5,sin rama 640,0.8008,0.1657
+yolov5,sin rama 640,0.8108,0.1315
+yolov5,sin rama 640,0.8208,0.0938
+yolov5,sin rama 640,0.8308,0.0703
+yolov5,sin rama 640,0.8408,0.0466
+yolov5,sin rama 640,0.8509,0.0
+yolov5,sin rama 640,0.8609,0.0
+yolov5,sin rama 640,0.8709,0.0
+yolov5,sin rama 640,0.8809,0.0
+yolov5,sin rama 640,0.8909,0.0
+yolov5,sin rama 640,0.9009,0.0
+yolov5,sin rama 640,0.9109,0.0
+yolov5,sin rama 640,0.9209,0.0
+yolov5,sin rama 640,0.9309,0.0
+yolov5,sin rama 640,0.9409,0.0
+yolov5,sin rama 640,0.951,0.0
+yolov5,sin rama 640,0.961,0.0
+yolov5,sin rama 640,0.971,0.0
+yolov5,sin rama 640,0.981,0.0
+yolov5,sin rama 640,0.991,0.0
+yolov5,few-shot 1280,0.0,1.0
+yolov5,few-shot 1280,0.01,1.0
+yolov5,few-shot 1280,0.02,1.0
+yolov5,few-shot 1280,0.03,1.0
+yolov5,few-shot 1280,0.04,1.0
+yolov5,few-shot 1280,0.0501,0.9901
+yolov5,few-shot 1280,0.0601,0.9901
+yolov5,few-shot 1280,0.0701,0.9901
+yolov5,few-shot 1280,0.0801,0.9901
+yolov5,few-shot 1280,0.0901,0.9895
+yolov5,few-shot 1280,0.1001,0.9895
+yolov5,few-shot 1280,0.1101,0.9895
+yolov5,few-shot 1280,0.1201,0.9895
+yolov5,few-shot 1280,0.1301,0.9863
+yolov5,few-shot 1280,0.1401,0.9863
+yolov5,few-shot 1280,0.1502,0.9863
+yolov5,few-shot 1280,0.1602,0.9863
+yolov5,few-shot 1280,0.1702,0.9863
+yolov5,few-shot 1280,0.1802,0.9863
+yolov5,few-shot 1280,0.1902,0.9863
+yolov5,few-shot 1280,0.2002,0.9843
+yolov5,few-shot 1280,0.2102,0.9843
+yolov5,few-shot 1280,0.2202,0.9843
+yolov5,few-shot 1280,0.2302,0.9838
+yolov5,few-shot 1280,0.2402,0.9838
+yolov5,few-shot 1280,0.2503,0.9814
+yolov5,few-shot 1280,0.2603,0.9808
+yolov5,few-shot 1280,0.2703,0.9808
+yolov5,few-shot 1280,0.2803,0.9784
+yolov5,few-shot 1280,0.2903,0.9749
+yolov5,few-shot 1280,0.3003,0.9729
+yolov5,few-shot 1280,0.3103,0.9729
+yolov5,few-shot 1280,0.3203,0.9717
+yolov5,few-shot 1280,0.3303,0.9693
+yolov5,few-shot 1280,0.3403,0.9673
+yolov5,few-shot 1280,0.3504,0.9661
+yolov5,few-shot 1280,0.3604,0.962
+yolov5,few-shot 1280,0.3704,0.9579
+yolov5,few-shot 1280,0.3804,0.9553
+yolov5,few-shot 1280,0.3904,0.9538
+yolov5,few-shot 1280,0.4004,0.9486
+yolov5,few-shot 1280,0.4104,0.9453
+yolov5,few-shot 1280,0.4204,0.9442
+yolov5,few-shot 1280,0.4304,0.94
+yolov5,few-shot 1280,0.4404,0.9393
+yolov5,few-shot 1280,0.4505,0.9339
+yolov5,few-shot 1280,0.4605,0.9324
+yolov5,few-shot 1280,0.4705,0.9216
+yolov5,few-shot 1280,0.4805,0.9183
+yolov5,few-shot 1280,0.4905,0.91
+yolov5,few-shot 1280,0.5005,0.8943
+yolov5,few-shot 1280,0.5105,0.8783
+yolov5,few-shot 1280,0.5205,0.8659
+yolov5,few-shot 1280,0.5305,0.8553
+yolov5,few-shot 1280,0.5405,0.8492
+yolov5,few-shot 1280,0.5506,0.8334
+yolov5,few-shot 1280,0.5606,0.8195
+yolov5,few-shot 1280,0.5706,0.8139
+yolov5,few-shot 1280,0.5806,0.799
+yolov5,few-shot 1280,0.5906,0.7714
+yolov5,few-shot 1280,0.6006,0.7522
+yolov5,few-shot 1280,0.6106,0.7386
+yolov5,few-shot 1280,0.6206,0.7101
+yolov5,few-shot 1280,0.6306,0.6834
+yolov5,few-shot 1280,0.6406,0.6641
+yolov5,few-shot 1280,0.6507,0.6447
+yolov5,few-shot 1280,0.6607,0.6304
+yolov5,few-shot 1280,0.6707,0.6085
+yolov5,few-shot 1280,0.6807,0.5885
+yolov5,few-shot 1280,0.6907,0.5533
+yolov5,few-shot 1280,0.7007,0.5218
+yolov5,few-shot 1280,0.7107,0.4894
+yolov5,few-shot 1280,0.7207,0.4464
+yolov5,few-shot 1280,0.7307,0.4107
+yolov5,few-shot 1280,0.7407,0.372
+yolov5,few-shot 1280,0.7508,0.3416
+yolov5,few-shot 1280,0.7608,0.3212
+yolov5,few-shot 1280,0.7708,0.2812
+yolov5,few-shot 1280,0.7808,0.25
+yolov5,few-shot 1280,0.7908,0.2302
+yolov5,few-shot 1280,0.8008,0.2042
+yolov5,few-shot 1280,0.8108,0.177
+yolov5,few-shot 1280,0.8208,0.1597
+yolov5,few-shot 1280,0.8308,0.1289
+yolov5,few-shot 1280,0.8408,0.1045
+yolov5,few-shot 1280,0.8509,0.0823
+yolov5,few-shot 1280,0.8609,0.0619
+yolov5,few-shot 1280,0.8709,0.0398
+yolov5,few-shot 1280,0.8809,0.0
+yolov5,few-shot 1280,0.8909,0.0
+yolov5,few-shot 1280,0.9009,0.0
+yolov5,few-shot 1280,0.9109,0.0
+yolov5,few-shot 1280,0.9209,0.0
+yolov5,few-shot 1280,0.9309,0.0
+yolov5,few-shot 1280,0.9409,0.0
+yolov5,few-shot 1280,0.951,0.0
+yolov5,few-shot 1280,0.961,0.0
+yolov5,few-shot 1280,0.971,0.0
+yolov5,few-shot 1280,0.981,0.0
+yolov5,few-shot 1280,0.991,0.0
+yolov8,few-shot 640,0.0,1.0
+yolov8,few-shot 640,0.01,1.0
+yolov8,few-shot 640,0.02,1.0
+yolov8,few-shot 640,0.03,1.0
+yolov8,few-shot 640,0.04,1.0
+yolov8,few-shot 640,0.0501,1.0
+yolov8,few-shot 640,0.0601,0.9951
+yolov8,few-shot 640,0.0701,0.9951
+yolov8,few-shot 640,0.0801,0.9951
+yolov8,few-shot 640,0.0901,0.9951
+yolov8,few-shot 640,0.1001,0.9935
+yolov8,few-shot 640,0.1101,0.9935
+yolov8,few-shot 640,0.1201,0.9935
+yolov8,few-shot 640,0.1301,0.9935
+yolov8,few-shot 640,0.1401,0.9906
+yolov8,few-shot 640,0.1502,0.9893
+yolov8,few-shot 640,0.1602,0.9893
+yolov8,few-shot 640,0.1702,0.9877
+yolov8,few-shot 640,0.1802,0.9837
+yolov8,few-shot 640,0.1902,0.9832
+yolov8,few-shot 640,0.2002,0.9832
+yolov8,few-shot 640,0.2102,0.9804
+yolov8,few-shot 640,0.2202,0.9804
+yolov8,few-shot 640,0.2302,0.9777
+yolov8,few-shot 640,0.2402,0.9731
+yolov8,few-shot 640,0.2503,0.9708
+yolov8,few-shot 640,0.2603,0.9562
+yolov8,few-shot 640,0.2703,0.9561
+yolov8,few-shot 640,0.2803,0.9431
+yolov8,few-shot 640,0.2903,0.9363
+yolov8,few-shot 640,0.3003,0.9339
+yolov8,few-shot 640,0.3103,0.9306
+yolov8,few-shot 640,0.3203,0.9306
+yolov8,few-shot 640,0.3303,0.9299
+yolov8,few-shot 640,0.3403,0.9273
+yolov8,few-shot 640,0.3504,0.9241
+yolov8,few-shot 640,0.3604,0.9221
+yolov8,few-shot 640,0.3704,0.9203
+yolov8,few-shot 640,0.3804,0.9178
+yolov8,few-shot 640,0.3904,0.9101
+yolov8,few-shot 640,0.4004,0.8992
+yolov8,few-shot 640,0.4104,0.897
+yolov8,few-shot 640,0.4204,0.8806
+yolov8,few-shot 640,0.4304,0.8704
+yolov8,few-shot 640,0.4404,0.8555
+yolov8,few-shot 640,0.4505,0.8386
+yolov8,few-shot 640,0.4605,0.8193
+yolov8,few-shot 640,0.4705,0.7994
+yolov8,few-shot 640,0.4805,0.782
+yolov8,few-shot 640,0.4905,0.7679
+yolov8,few-shot 640,0.5005,0.7444
+yolov8,few-shot 640,0.5105,0.7164
+yolov8,few-shot 640,0.5205,0.6895
+yolov8,few-shot 640,0.5305,0.6426
+yolov8,few-shot 640,0.5405,0.6155
+yolov8,few-shot 640,0.5506,0.5523
+yolov8,few-shot 640,0.5606,0.5231
+yolov8,few-shot 640,0.5706,0.4696
+yolov8,few-shot 640,0.5806,0.4111
+yolov8,few-shot 640,0.5906,0.3724
+yolov8,few-shot 640,0.6006,0.2954
+yolov8,few-shot 640,0.6106,0.2587
+yolov8,few-shot 640,0.6206,0.2058
+yolov8,few-shot 640,0.6306,0.1683
+yolov8,few-shot 640,0.6406,0.1029
+yolov8,few-shot 640,0.6507,0.0
+yolov8,few-shot 640,0.6607,0.0
+yolov8,few-shot 640,0.6707,0.0
+yolov8,few-shot 640,0.6807,0.0
+yolov8,few-shot 640,0.6907,0.0
+yolov8,few-shot 640,0.7007,0.0
+yolov8,few-shot 640,0.7107,0.0
+yolov8,few-shot 640,0.7207,0.0
+yolov8,few-shot 640,0.7307,0.0
+yolov8,few-shot 640,0.7407,0.0
+yolov8,few-shot 640,0.7508,0.0
+yolov8,few-shot 640,0.7608,0.0
+yolov8,few-shot 640,0.7708,0.0
+yolov8,few-shot 640,0.7808,0.0
+yolov8,few-shot 640,0.7908,0.0
+yolov8,few-shot 640,0.8008,0.0
+yolov8,few-shot 640,0.8108,0.0
+yolov8,few-shot 640,0.8208,0.0
+yolov8,few-shot 640,0.8308,0.0
+yolov8,few-shot 640,0.8408,0.0
+yolov8,few-shot 640,0.8509,0.0
+yolov8,few-shot 640,0.8609,0.0
+yolov8,few-shot 640,0.8709,0.0
+yolov8,few-shot 640,0.8809,0.0
+yolov8,few-shot 640,0.8909,0.0
+yolov8,few-shot 640,0.9009,0.0
+yolov8,few-shot 640,0.9109,0.0
+yolov8,few-shot 640,0.9209,0.0
+yolov8,few-shot 640,0.9309,0.0
+yolov8,few-shot 640,0.9409,0.0
+yolov8,few-shot 640,0.951,0.0
+yolov8,few-shot 640,0.961,0.0
+yolov8,few-shot 640,0.971,0.0
+yolov8,few-shot 640,0.981,0.0
+yolov8,few-shot 640,0.991,0.0
+yolov8,sin rama 640,0.0,1.0
+yolov8,sin rama 640,0.01,1.0
+yolov8,sin rama 640,0.02,1.0
+yolov8,sin rama 640,0.03,1.0
+yolov8,sin rama 640,0.04,1.0
+yolov8,sin rama 640,0.0501,1.0
+yolov8,sin rama 640,0.0601,1.0
+yolov8,sin rama 640,0.0701,0.9965
+yolov8,sin rama 640,0.0801,0.9965
+yolov8,sin rama 640,0.0901,0.9965
+yolov8,sin rama 640,0.1001,0.9965
+yolov8,sin rama 640,0.1101,0.9965
+yolov8,sin rama 640,0.1201,0.9965
+yolov8,sin rama 640,0.1301,0.9949
+yolov8,sin rama 640,0.1401,0.9949
+yolov8,sin rama 640,0.1502,0.9949
+yolov8,sin rama 640,0.1602,0.9949
+yolov8,sin rama 640,0.1702,0.9949
+yolov8,sin rama 640,0.1802,0.9934
+yolov8,sin rama 640,0.1902,0.9934
+yolov8,sin rama 640,0.2002,0.9934
+yolov8,sin rama 640,0.2102,0.992
+yolov8,sin rama 640,0.2202,0.992
+yolov8,sin rama 640,0.2302,0.9905
+yolov8,sin rama 640,0.2402,0.9892
+yolov8,sin rama 640,0.2503,0.9892
+yolov8,sin rama 640,0.2603,0.9892
+yolov8,sin rama 640,0.2703,0.9892
+yolov8,sin rama 640,0.2803,0.9892
+yolov8,sin rama 640,0.2903,0.9881
+yolov8,sin rama 640,0.3003,0.9881
+yolov8,sin rama 640,0.3103,0.9881
+yolov8,sin rama 640,0.3203,0.9881
+yolov8,sin rama 640,0.3303,0.9881
+yolov8,sin rama 640,0.3403,0.9874
+yolov8,sin rama 640,0.3504,0.9863
+yolov8,sin rama 640,0.3604,0.9838
+yolov8,sin rama 640,0.3704,0.9838
+yolov8,sin rama 640,0.3804,0.9834
+yolov8,sin rama 640,0.3904,0.9834
+yolov8,sin rama 640,0.4004,0.9804
+yolov8,sin rama 640,0.4104,0.977
+yolov8,sin rama 640,0.4204,0.9765
+yolov8,sin rama 640,0.4304,0.9762
+yolov8,sin rama 640,0.4404,0.9762
+yolov8,sin rama 640,0.4505,0.9762
+yolov8,sin rama 640,0.4605,0.9749
+yolov8,sin rama 640,0.4705,0.9745
+yolov8,sin rama 640,0.4805,0.9743
+yolov8,sin rama 640,0.4905,0.9729
+yolov8,sin rama 640,0.5005,0.9717
+yolov8,sin rama 640,0.5105,0.9707
+yolov8,sin rama 640,0.5205,0.9701
+yolov8,sin rama 640,0.5305,0.9683
+yolov8,sin rama 640,0.5405,0.9631
+yolov8,sin rama 640,0.5506,0.9626
+yolov8,sin rama 640,0.5606,0.9539
+yolov8,sin rama 640,0.5706,0.9482
+yolov8,sin rama 640,0.5806,0.9436
+yolov8,sin rama 640,0.5906,0.9391
+yolov8,sin rama 640,0.6006,0.9311
+yolov8,sin rama 640,0.6106,0.9265
+yolov8,sin rama 640,0.6206,0.9178
+yolov8,sin rama 640,0.6306,0.9031
+yolov8,sin rama 640,0.6406,0.8791
+yolov8,sin rama 640,0.6507,0.8594
+yolov8,sin rama 640,0.6607,0.8414
+yolov8,sin rama 640,0.6707,0.8207
+yolov8,sin rama 640,0.6807,0.7984
+yolov8,sin rama 640,0.6907,0.7693
+yolov8,sin rama 640,0.7007,0.7286
+yolov8,sin rama 640,0.7107,0.7061
+yolov8,sin rama 640,0.7207,0.6539
+yolov8,sin rama 640,0.7307,0.6167
+yolov8,sin rama 640,0.7407,0.5744
+yolov8,sin rama 640,0.7508,0.53
+yolov8,sin rama 640,0.7608,0.4471
+yolov8,sin rama 640,0.7708,0.3454
+yolov8,sin rama 640,0.7808,0.28
+yolov8,sin rama 640,0.7908,0.2243
+yolov8,sin rama 640,0.8008,0.2001
+yolov8,sin rama 640,0.8108,0.1429
+yolov8,sin rama 640,0.8208,0.1078
+yolov8,sin rama 640,0.8308,0.0723
+yolov8,sin rama 640,0.8408,0.046
+yolov8,sin rama 640,0.8509,0.0336
+yolov8,sin rama 640,0.8609,0.0
+yolov8,sin rama 640,0.8709,0.0
+yolov8,sin rama 640,0.8809,0.0
+yolov8,sin rama 640,0.8909,0.0
+yolov8,sin rama 640,0.9009,0.0
+yolov8,sin rama 640,0.9109,0.0
+yolov8,sin rama 640,0.9209,0.0
+yolov8,sin rama 640,0.9309,0.0
+yolov8,sin rama 640,0.9409,0.0
+yolov8,sin rama 640,0.951,0.0
+yolov8,sin rama 640,0.961,0.0
+yolov8,sin rama 640,0.971,0.0
+yolov8,sin rama 640,0.981,0.0
+yolov8,sin rama 640,0.991,0.0
+yolov8,few-shot 1280,0.0,1.0
+yolov8,few-shot 1280,0.01,0.9888
+yolov8,few-shot 1280,0.02,0.9888
+yolov8,few-shot 1280,0.03,0.9888
+yolov8,few-shot 1280,0.04,0.9888
+yolov8,few-shot 1280,0.0501,0.9888
+yolov8,few-shot 1280,0.0601,0.9888
+yolov8,few-shot 1280,0.0701,0.9888
+yolov8,few-shot 1280,0.0801,0.9888
+yolov8,few-shot 1280,0.0901,0.9888
+yolov8,few-shot 1280,0.1001,0.9888
+yolov8,few-shot 1280,0.1101,0.9888
+yolov8,few-shot 1280,0.1201,0.9888
+yolov8,few-shot 1280,0.1301,0.9888
+yolov8,few-shot 1280,0.1401,0.9888
+yolov8,few-shot 1280,0.1502,0.9888
+yolov8,few-shot 1280,0.1602,0.9888
+yolov8,few-shot 1280,0.1702,0.9888
+yolov8,few-shot 1280,0.1802,0.9888
+yolov8,few-shot 1280,0.1902,0.9888
+yolov8,few-shot 1280,0.2002,0.9887
+yolov8,few-shot 1280,0.2102,0.9887
+yolov8,few-shot 1280,0.2202,0.9887
+yolov8,few-shot 1280,0.2302,0.9887
+yolov8,few-shot 1280,0.2402,0.9856
+yolov8,few-shot 1280,0.2503,0.9852
+yolov8,few-shot 1280,0.2603,0.9852
+yolov8,few-shot 1280,0.2703,0.9826
+yolov8,few-shot 1280,0.2803,0.9822
+yolov8,few-shot 1280,0.2903,0.9822
+yolov8,few-shot 1280,0.3003,0.9816
+yolov8,few-shot 1280,0.3103,0.9816
+yolov8,few-shot 1280,0.3203,0.9816
+yolov8,few-shot 1280,0.3303,0.9816
+yolov8,few-shot 1280,0.3403,0.9816
+yolov8,few-shot 1280,0.3504,0.9816
+yolov8,few-shot 1280,0.3604,0.9809
+yolov8,few-shot 1280,0.3704,0.9805
+yolov8,few-shot 1280,0.3804,0.9805
+yolov8,few-shot 1280,0.3904,0.9757
+yolov8,few-shot 1280,0.4004,0.9726
+yolov8,few-shot 1280,0.4104,0.9726
+yolov8,few-shot 1280,0.4204,0.9722
+yolov8,few-shot 1280,0.4304,0.9687
+yolov8,few-shot 1280,0.4404,0.9687
+yolov8,few-shot 1280,0.4505,0.9661
+yolov8,few-shot 1280,0.4605,0.965
+yolov8,few-shot 1280,0.4705,0.9636
+yolov8,few-shot 1280,0.4805,0.9627
+yolov8,few-shot 1280,0.4905,0.9575
+yolov8,few-shot 1280,0.5005,0.9527
+yolov8,few-shot 1280,0.5105,0.952
+yolov8,few-shot 1280,0.5205,0.952
+yolov8,few-shot 1280,0.5305,0.944
+yolov8,few-shot 1280,0.5405,0.937
+yolov8,few-shot 1280,0.5506,0.93
+yolov8,few-shot 1280,0.5606,0.923
+yolov8,few-shot 1280,0.5706,0.9195
+yolov8,few-shot 1280,0.5806,0.9153
+yolov8,few-shot 1280,0.5906,0.9095
+yolov8,few-shot 1280,0.6006,0.8974
+yolov8,few-shot 1280,0.6106,0.892
+yolov8,few-shot 1280,0.6206,0.8856
+yolov8,few-shot 1280,0.6306,0.8801
+yolov8,few-shot 1280,0.6406,0.8603
+yolov8,few-shot 1280,0.6507,0.8412
+yolov8,few-shot 1280,0.6607,0.8325
+yolov8,few-shot 1280,0.6707,0.8117
+yolov8,few-shot 1280,0.6807,0.7873
+yolov8,few-shot 1280,0.6907,0.7701
+yolov8,few-shot 1280,0.7007,0.7502
+yolov8,few-shot 1280,0.7107,0.7215
+yolov8,few-shot 1280,0.7207,0.6788
+yolov8,few-shot 1280,0.7307,0.6582
+yolov8,few-shot 1280,0.7407,0.6049
+yolov8,few-shot 1280,0.7508,0.5798
+yolov8,few-shot 1280,0.7608,0.548
+yolov8,few-shot 1280,0.7708,0.5041
+yolov8,few-shot 1280,0.7808,0.4662
+yolov8,few-shot 1280,0.7908,0.4305
+yolov8,few-shot 1280,0.8008,0.4073
+yolov8,few-shot 1280,0.8108,0.3536
+yolov8,few-shot 1280,0.8208,0.2935
+yolov8,few-shot 1280,0.8308,0.2525
+yolov8,few-shot 1280,0.8408,0.2219
+yolov8,few-shot 1280,0.8509,0.1752
+yolov8,few-shot 1280,0.8609,0.1378
+yolov8,few-shot 1280,0.8709,0.1112
+yolov8,few-shot 1280,0.8809,0.0953
+yolov8,few-shot 1280,0.8909,0.0618
+yolov8,few-shot 1280,0.9009,0.0393
+yolov8,few-shot 1280,0.9109,0.0
+yolov8,few-shot 1280,0.9209,0.0
+yolov8,few-shot 1280,0.9309,0.0
+yolov8,few-shot 1280,0.9409,0.0
+yolov8,few-shot 1280,0.951,0.0
+yolov8,few-shot 1280,0.961,0.0
+yolov8,few-shot 1280,0.971,0.0
+yolov8,few-shot 1280,0.981,0.0
+yolov8,few-shot 1280,0.991,0.0
+yolo11,few-shot 640,0.0,1.0
+yolo11,few-shot 640,0.01,1.0
+yolo11,few-shot 640,0.02,1.0
+yolo11,few-shot 640,0.03,1.0
+yolo11,few-shot 640,0.04,1.0
+yolo11,few-shot 640,0.0501,1.0
+yolo11,few-shot 640,0.0601,0.9848
+yolo11,few-shot 640,0.0701,0.9848
+yolo11,few-shot 640,0.0801,0.9848
+yolo11,few-shot 640,0.0901,0.9811
+yolo11,few-shot 640,0.1001,0.9797
+yolo11,few-shot 640,0.1101,0.9797
+yolo11,few-shot 640,0.1201,0.9797
+yolo11,few-shot 640,0.1301,0.9793
+yolo11,few-shot 640,0.1401,0.9793
+yolo11,few-shot 640,0.1502,0.9743
+yolo11,few-shot 640,0.1602,0.9738
+yolo11,few-shot 640,0.1702,0.9709
+yolo11,few-shot 640,0.1802,0.97
+yolo11,few-shot 640,0.1902,0.97
+yolo11,few-shot 640,0.2002,0.97
+yolo11,few-shot 640,0.2102,0.9688
+yolo11,few-shot 640,0.2202,0.9688
+yolo11,few-shot 640,0.2302,0.9668
+yolo11,few-shot 640,0.2402,0.9661
+yolo11,few-shot 640,0.2503,0.9619
+yolo11,few-shot 640,0.2603,0.9613
+yolo11,few-shot 640,0.2703,0.9612
+yolo11,few-shot 640,0.2803,0.9605
+yolo11,few-shot 640,0.2903,0.9565
+yolo11,few-shot 640,0.3003,0.9547
+yolo11,few-shot 640,0.3103,0.95
+yolo11,few-shot 640,0.3203,0.95
+yolo11,few-shot 640,0.3303,0.9443
+yolo11,few-shot 640,0.3403,0.9299
+yolo11,few-shot 640,0.3504,0.9237
+yolo11,few-shot 640,0.3604,0.9181
+yolo11,few-shot 640,0.3704,0.9156
+yolo11,few-shot 640,0.3804,0.9008
+yolo11,few-shot 640,0.3904,0.8946
+yolo11,few-shot 640,0.4004,0.8921
+yolo11,few-shot 640,0.4104,0.8849
+yolo11,few-shot 640,0.4204,0.8686
+yolo11,few-shot 640,0.4304,0.8645
+yolo11,few-shot 640,0.4404,0.8504
+yolo11,few-shot 640,0.4505,0.8346
+yolo11,few-shot 640,0.4605,0.8279
+yolo11,few-shot 640,0.4705,0.8118
+yolo11,few-shot 640,0.4805,0.7993
+yolo11,few-shot 640,0.4905,0.7782
+yolo11,few-shot 640,0.5005,0.7559
+yolo11,few-shot 640,0.5105,0.7298
+yolo11,few-shot 640,0.5205,0.7076
+yolo11,few-shot 640,0.5305,0.6734
+yolo11,few-shot 640,0.5405,0.6516
+yolo11,few-shot 640,0.5506,0.6159
+yolo11,few-shot 640,0.5606,0.5956
+yolo11,few-shot 640,0.5706,0.5815
+yolo11,few-shot 640,0.5806,0.5415
+yolo11,few-shot 640,0.5906,0.492
+yolo11,few-shot 640,0.6006,0.4138
+yolo11,few-shot 640,0.6106,0.3333
+yolo11,few-shot 640,0.6206,0.2896
+yolo11,few-shot 640,0.6306,0.2026
+yolo11,few-shot 640,0.6406,0.1446
+yolo11,few-shot 640,0.6507,0.0875
+yolo11,few-shot 640,0.6607,0.0
+yolo11,few-shot 640,0.6707,0.0
+yolo11,few-shot 640,0.6807,0.0
+yolo11,few-shot 640,0.6907,0.0
+yolo11,few-shot 640,0.7007,0.0
+yolo11,few-shot 640,0.7107,0.0
+yolo11,few-shot 640,0.7207,0.0
+yolo11,few-shot 640,0.7307,0.0
+yolo11,few-shot 640,0.7407,0.0
+yolo11,few-shot 640,0.7508,0.0
+yolo11,few-shot 640,0.7608,0.0
+yolo11,few-shot 640,0.7708,0.0
+yolo11,few-shot 640,0.7808,0.0
+yolo11,few-shot 640,0.7908,0.0
+yolo11,few-shot 640,0.8008,0.0
+yolo11,few-shot 640,0.8108,0.0
+yolo11,few-shot 640,0.8208,0.0
+yolo11,few-shot 640,0.8308,0.0
+yolo11,few-shot 640,0.8408,0.0
+yolo11,few-shot 640,0.8509,0.0
+yolo11,few-shot 640,0.8609,0.0
+yolo11,few-shot 640,0.8709,0.0
+yolo11,few-shot 640,0.8809,0.0
+yolo11,few-shot 640,0.8909,0.0
+yolo11,few-shot 640,0.9009,0.0
+yolo11,few-shot 640,0.9109,0.0
+yolo11,few-shot 640,0.9209,0.0
+yolo11,few-shot 640,0.9309,0.0
+yolo11,few-shot 640,0.9409,0.0
+yolo11,few-shot 640,0.951,0.0
+yolo11,few-shot 640,0.961,0.0
+yolo11,few-shot 640,0.971,0.0
+yolo11,few-shot 640,0.981,0.0
+yolo11,few-shot 640,0.991,0.0
+yolo11,sin rama 640,0.0,1.0
+yolo11,sin rama 640,0.01,1.0
+yolo11,sin rama 640,0.02,1.0
+yolo11,sin rama 640,0.03,1.0
+yolo11,sin rama 640,0.04,0.9926
+yolo11,sin rama 640,0.0501,0.9926
+yolo11,sin rama 640,0.0601,0.9926
+yolo11,sin rama 640,0.0701,0.9925
+yolo11,sin rama 640,0.0801,0.9925
+yolo11,sin rama 640,0.0901,0.9925
+yolo11,sin rama 640,0.1001,0.9925
+yolo11,sin rama 640,0.1101,0.9925
+yolo11,sin rama 640,0.1201,0.9908
+yolo11,sin rama 640,0.1301,0.9908
+yolo11,sin rama 640,0.1401,0.9908
+yolo11,sin rama 640,0.1502,0.9896
+yolo11,sin rama 640,0.1602,0.9896
+yolo11,sin rama 640,0.1702,0.9852
+yolo11,sin rama 640,0.1802,0.9835
+yolo11,sin rama 640,0.1902,0.9819
+yolo11,sin rama 640,0.2002,0.981
+yolo11,sin rama 640,0.2102,0.9796
+yolo11,sin rama 640,0.2202,0.9796
+yolo11,sin rama 640,0.2302,0.9796
+yolo11,sin rama 640,0.2402,0.9796
+yolo11,sin rama 640,0.2503,0.9796
+yolo11,sin rama 640,0.2603,0.9778
+yolo11,sin rama 640,0.2703,0.9778
+yolo11,sin rama 640,0.2803,0.9778
+yolo11,sin rama 640,0.2903,0.9778
+yolo11,sin rama 640,0.3003,0.9777
+yolo11,sin rama 640,0.3103,0.9777
+yolo11,sin rama 640,0.3203,0.9761
+yolo11,sin rama 640,0.3303,0.9754
+yolo11,sin rama 640,0.3403,0.9754
+yolo11,sin rama 640,0.3504,0.9754
+yolo11,sin rama 640,0.3604,0.9754
+yolo11,sin rama 640,0.3704,0.9754
+yolo11,sin rama 640,0.3804,0.9754
+yolo11,sin rama 640,0.3904,0.9754
+yolo11,sin rama 640,0.4004,0.9754
+yolo11,sin rama 640,0.4104,0.9729
+yolo11,sin rama 640,0.4204,0.9714
+yolo11,sin rama 640,0.4304,0.9702
+yolo11,sin rama 640,0.4404,0.9679
+yolo11,sin rama 640,0.4505,0.9675
+yolo11,sin rama 640,0.4605,0.9663
+yolo11,sin rama 640,0.4705,0.9663
+yolo11,sin rama 640,0.4805,0.9663
+yolo11,sin rama 640,0.4905,0.965
+yolo11,sin rama 640,0.5005,0.9625
+yolo11,sin rama 640,0.5105,0.9559
+yolo11,sin rama 640,0.5205,0.9542
+yolo11,sin rama 640,0.5305,0.9508
+yolo11,sin rama 640,0.5405,0.9493
+yolo11,sin rama 640,0.5506,0.9479
+yolo11,sin rama 640,0.5606,0.9445
+yolo11,sin rama 640,0.5706,0.9376
+yolo11,sin rama 640,0.5806,0.9342
+yolo11,sin rama 640,0.5906,0.9274
+yolo11,sin rama 640,0.6006,0.8988
+yolo11,sin rama 640,0.6106,0.8722
+yolo11,sin rama 640,0.6206,0.8479
+yolo11,sin rama 640,0.6306,0.8249
+yolo11,sin rama 640,0.6406,0.7963
+yolo11,sin rama 640,0.6507,0.771
+yolo11,sin rama 640,0.6607,0.725
+yolo11,sin rama 640,0.6707,0.6849
+yolo11,sin rama 640,0.6807,0.6588
+yolo11,sin rama 640,0.6907,0.6104
+yolo11,sin rama 640,0.7007,0.5609
+yolo11,sin rama 640,0.7107,0.5247
+yolo11,sin rama 640,0.7207,0.4638
+yolo11,sin rama 640,0.7307,0.4022
+yolo11,sin rama 640,0.7407,0.3612
+yolo11,sin rama 640,0.7508,0.3211
+yolo11,sin rama 640,0.7608,0.2709
+yolo11,sin rama 640,0.7708,0.2292
+yolo11,sin rama 640,0.7808,0.1847
+yolo11,sin rama 640,0.7908,0.152
+yolo11,sin rama 640,0.8008,0.1177
+yolo11,sin rama 640,0.8108,0.0911
+yolo11,sin rama 640,0.8208,0.0675
+yolo11,sin rama 640,0.8308,0.0506
+yolo11,sin rama 640,0.8408,0.0389
+yolo11,sin rama 640,0.8509,0.0
+yolo11,sin rama 640,0.8609,0.0
+yolo11,sin rama 640,0.8709,0.0
+yolo11,sin rama 640,0.8809,0.0
+yolo11,sin rama 640,0.8909,0.0
+yolo11,sin rama 640,0.9009,0.0
+yolo11,sin rama 640,0.9109,0.0
+yolo11,sin rama 640,0.9209,0.0
+yolo11,sin rama 640,0.9309,0.0
+yolo11,sin rama 640,0.9409,0.0
+yolo11,sin rama 640,0.951,0.0
+yolo11,sin rama 640,0.961,0.0
+yolo11,sin rama 640,0.971,0.0
+yolo11,sin rama 640,0.981,0.0
+yolo11,sin rama 640,0.991,0.0
+yolo11,few-shot 1280,0.0,1.0
+yolo11,few-shot 1280,0.01,1.0
+yolo11,few-shot 1280,0.02,1.0
+yolo11,few-shot 1280,0.03,1.0
+yolo11,few-shot 1280,0.04,1.0
+yolo11,few-shot 1280,0.0501,1.0
+yolo11,few-shot 1280,0.0601,1.0
+yolo11,few-shot 1280,0.0701,1.0
+yolo11,few-shot 1280,0.0801,1.0
+yolo11,few-shot 1280,0.0901,1.0
+yolo11,few-shot 1280,0.1001,1.0
+yolo11,few-shot 1280,0.1101,1.0
+yolo11,few-shot 1280,0.1201,1.0
+yolo11,few-shot 1280,0.1301,0.9974
+yolo11,few-shot 1280,0.1401,0.9974
+yolo11,few-shot 1280,0.1502,0.9974
+yolo11,few-shot 1280,0.1602,0.9974
+yolo11,few-shot 1280,0.1702,0.9974
+yolo11,few-shot 1280,0.1802,0.9936
+yolo11,few-shot 1280,0.1902,0.9936
+yolo11,few-shot 1280,0.2002,0.9936
+yolo11,few-shot 1280,0.2102,0.9936
+yolo11,few-shot 1280,0.2202,0.9936
+yolo11,few-shot 1280,0.2302,0.9936
+yolo11,few-shot 1280,0.2402,0.9936
+yolo11,few-shot 1280,0.2503,0.9936
+yolo11,few-shot 1280,0.2603,0.9936
+yolo11,few-shot 1280,0.2703,0.9936
+yolo11,few-shot 1280,0.2803,0.9929
+yolo11,few-shot 1280,0.2903,0.9929
+yolo11,few-shot 1280,0.3003,0.9929
+yolo11,few-shot 1280,0.3103,0.9917
+yolo11,few-shot 1280,0.3203,0.9891
+yolo11,few-shot 1280,0.3303,0.9868
+yolo11,few-shot 1280,0.3403,0.9854
+yolo11,few-shot 1280,0.3504,0.9854
+yolo11,few-shot 1280,0.3604,0.9833
+yolo11,few-shot 1280,0.3704,0.983
+yolo11,few-shot 1280,0.3804,0.983
+yolo11,few-shot 1280,0.3904,0.9779
+yolo11,few-shot 1280,0.4004,0.974
+yolo11,few-shot 1280,0.4104,0.971
+yolo11,few-shot 1280,0.4204,0.971
+yolo11,few-shot 1280,0.4304,0.971
+yolo11,few-shot 1280,0.4404,0.971
+yolo11,few-shot 1280,0.4505,0.9694
+yolo11,few-shot 1280,0.4605,0.968
+yolo11,few-shot 1280,0.4705,0.968
+yolo11,few-shot 1280,0.4805,0.9672
+yolo11,few-shot 1280,0.4905,0.9617
+yolo11,few-shot 1280,0.5005,0.9513
+yolo11,few-shot 1280,0.5105,0.949
+yolo11,few-shot 1280,0.5205,0.9476
+yolo11,few-shot 1280,0.5305,0.9476
+yolo11,few-shot 1280,0.5405,0.9472
+yolo11,few-shot 1280,0.5506,0.9459
+yolo11,few-shot 1280,0.5606,0.9438
+yolo11,few-shot 1280,0.5706,0.9339
+yolo11,few-shot 1280,0.5806,0.9309
+yolo11,few-shot 1280,0.5906,0.9231
+yolo11,few-shot 1280,0.6006,0.9228
+yolo11,few-shot 1280,0.6106,0.9172
+yolo11,few-shot 1280,0.6206,0.9064
+yolo11,few-shot 1280,0.6306,0.8928
+yolo11,few-shot 1280,0.6406,0.8862
+yolo11,few-shot 1280,0.6507,0.8797
+yolo11,few-shot 1280,0.6607,0.8699
+yolo11,few-shot 1280,0.6707,0.8523
+yolo11,few-shot 1280,0.6807,0.8415
+yolo11,few-shot 1280,0.6907,0.8189
+yolo11,few-shot 1280,0.7007,0.7862
+yolo11,few-shot 1280,0.7107,0.7514
+yolo11,few-shot 1280,0.7207,0.7138
+yolo11,few-shot 1280,0.7307,0.6761
+yolo11,few-shot 1280,0.7407,0.6468
+yolo11,few-shot 1280,0.7508,0.614
+yolo11,few-shot 1280,0.7608,0.5739
+yolo11,few-shot 1280,0.7708,0.5186
+yolo11,few-shot 1280,0.7808,0.4921
+yolo11,few-shot 1280,0.7908,0.4624
+yolo11,few-shot 1280,0.8008,0.413
+yolo11,few-shot 1280,0.8108,0.3671
+yolo11,few-shot 1280,0.8208,0.3126
+yolo11,few-shot 1280,0.8308,0.2702
+yolo11,few-shot 1280,0.8408,0.2425
+yolo11,few-shot 1280,0.8509,0.2094
+yolo11,few-shot 1280,0.8609,0.1738
+yolo11,few-shot 1280,0.8709,0.1347
+yolo11,few-shot 1280,0.8809,0.1016
+yolo11,few-shot 1280,0.8909,0.062
+yolo11,few-shot 1280,0.9009,0.0414
+yolo11,few-shot 1280,0.9109,0.0
+yolo11,few-shot 1280,0.9209,0.0
+yolo11,few-shot 1280,0.9309,0.0
+yolo11,few-shot 1280,0.9409,0.0
+yolo11,few-shot 1280,0.951,0.0
+yolo11,few-shot 1280,0.961,0.0
+yolo11,few-shot 1280,0.971,0.0
+yolo11,few-shot 1280,0.981,0.0
+yolo11,few-shot 1280,0.991,0.0

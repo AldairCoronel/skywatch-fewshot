@@ -1,0 +1,7 @@
+nombre,fitness_val_A,fitness_val_B,fase_elegida,minutos
+yolo11_fs_300_1280,0.356669,0.378072,B,8.8
+yolo11_sinrama_300,0.34869,0.344965,A,3.17
+yolov5_fs_300_1280,0.337608,0.332141,A,15.48
+yolov5_sinrama_300,0.356834,0.344229,A,5.23
+yolov8_fs_300_1280,0.341519,0.3633930000000001,B,2.65
+yolov8_sinrama_300,0.354478,0.348943,A,5.14

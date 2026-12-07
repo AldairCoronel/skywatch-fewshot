@@ -1,0 +1,4 @@
+modelo,parametros_M,tamano_MB,hardware,drones,drones_cubiertos,recall_agnostico,detecciones_por_imagen,clases_asignadas,ms_inferencia,ms_total,fps_inferencia,fps_total
+"yolov5Extended (base, COCO)",2.65,5.55,Tesla T4,2245,724,0.3225,0.845,airplane:396; kite:281; bird:20; person:15; bench:7,6.56,8.65,152.5,115.7
+"yolov8Extended (base, COCO)",3.16,6.53,Tesla T4,2245,690,0.3073,0.851,airplane:422; kite:222; bird:20; person:12; bench:5,7.69,10.37,130.0,96.4
+"yolo11Extended (base, COCO)",2.62,5.53,Tesla T4,2245,826,0.3679,0.972,airplane:511; kite:249; bird:36; person:16; boat:5,11.14,13.92,89.8,71.9
